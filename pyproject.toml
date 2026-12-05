@@ -1,0 +1,17 @@
+[project]
+name = "ml-another"
+version = "0.1.0"
+description = "Notebooks for beer consumption forecasting and SDSS object classification"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.10",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.8",
+]
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.5",
+]
