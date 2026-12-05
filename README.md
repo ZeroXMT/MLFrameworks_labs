@@ -1,20 +1,24 @@
-# Machine learning notebooks
+# Ноутбуки по машинному обучению
 
-- [`beer_consumption_sao_paulo.ipynb`](beer_consumption_sao_paulo.ipynb) — analysis and one-day-ahead forecasting of daily beer consumption in São Paulo (`Consumo_cerveja.csv`, 2015, in Russian).
-- [`star_classification.ipynb`](star_classification.ipynb) — classification of stars, galaxies, and quasars (`star_classification.csv`) with and without spectroscopic redshift, grouped by `obj_ID`, plus error analysis against SIMBAD/Gaia and SDSS cutouts (in Russian).
+- [`beer_consumption_sao_paulo.ipynb`](beer_consumption_sao_paulo.ipynb) — анализ и прогноз дневного потребления пива в Сан-Паулу на день вперёд (`Consumo_cerveja.csv`, 2015).
+- [`star_classification.ipynb`](star_classification.ipynb) — классификация звёзд, галактик и квазаров (`star_classification.csv`) только по фотометрии и с добавлением спектроскопического `redshift`, с групповым разбиением по `obj_ID`, разбором ошибок по SIMBAD/Gaia и локальными снимками SDSS.
 
-## Run
+## Запуск
 
-With [uv](https://docs.astral.sh/uv/) installed:
+При установленном [uv](https://docs.astral.sh/uv/):
 
 ```sh
 uv sync --locked
 uv run --locked jupyter lab
 ```
 
-Or execute from the command line:
+Или запуск из командной строки с сохранением выводов:
 
 ```sh
 uv run --locked jupyter nbconvert --to notebook --execute --inplace beer_consumption_sao_paulo.ipynb
 uv run --locked jupyter nbconvert --to notebook --execute --inplace star_classification.ipynb
 ```
+
+## Сreds
+
+Выполнил Береговин Тимофей; М8О-406Б-23  
