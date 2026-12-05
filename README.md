@@ -1,7 +1,18 @@
-# Ноутбуки по машинному обучению
+# Лабораторные работы по машинному обучению
 
-- [`beer_consumption_sao_paulo.ipynb`](beer_consumption_sao_paulo.ipynb) — анализ и прогноз дневного потребления пива в Сан-Паулу на день вперёд (`Consumo_cerveja.csv`, 2015).
-- [`star_classification.ipynb`](star_classification.ipynb) — классификация звёзд, галактик и квазаров (`star_classification.csv`) только по фотометрии и с добавлением спектроскопического `redshift`, с групповым разбиением по `obj_ID`, разбором ошибок по SIMBAD/Gaia и локальными снимками SDSS.
+| Работа | Алгоритм | Ноутбук |
+|---|---|---|
+| 1 | Метод ближайших соседей (KNN) | [ЛР №1](lab01_knn.ipynb) |
+| 2 | Логистическая и линейная регрессия | [ЛР №2](lab02_linear_logistic.ipynb) |
+| 3 | Решающее дерево | [ЛР №3](lab03_decision_tree.ipynb) |
+| 4 | Случайный лес | [ЛР №4](lab04_random_forest.ipynb) |
+| 5 | Градиентный бустинг | [ЛР №5](lab05_gradient_boosting.ipynb) |
+
+[Итоговое сравнение пяти алгоритмов](lab_summary.ipynb)
+
+Во всех работах решаются две общие задачи на одинаковых разбиениях и метриках:
+- **Классификация (`star_classification.csv`):** разделение звёзд, галактик и квазаров по фотометрии SDSS (9 признаков: `u, g, r, i, z` и цветовые индексы), групповое разбиение по `obj_ID`, метрики **Macro-F1** и **Accuracy**.
+- **Регрессия (`Consumo_cerveja.csv`):** прогноз дневного потребления пива в Сан-Паулу по погоде и флагу выходных (5 признаков), хронологическое разбиение 80/20, метрики **MAE**, **RMSE** и **R²**.
 
 ## Запуск
 
@@ -15,10 +26,5 @@ uv run --locked jupyter lab
 Или запуск из командной строки с сохранением выводов:
 
 ```sh
-uv run --locked jupyter nbconvert --to notebook --execute --inplace beer_consumption_sao_paulo.ipynb
-uv run --locked jupyter nbconvert --to notebook --execute --inplace star_classification.ipynb
+uv run --locked jupyter nbconvert --to notebook --execute --inplace lab01_knn.ipynb
 ```
-
-## Сreds
-
-Выполнил Береговин Тимофей; М8О-406Б-23  
