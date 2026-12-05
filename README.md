@@ -28,3 +28,9 @@ uv run --locked jupyter lab
 ```sh
 uv run --locked jupyter nbconvert --to notebook --execute --inplace lab01_knn.ipynb
 ```
+
+## Датасеты
+
+классификация: https://www.kaggle.com/datasets/fedesoriano/stellar-classification-dataset-sdss17
+
+регрессия: https://www.kaggle.com/datasets/dongeorge/beer-consumption-sao-paulo
